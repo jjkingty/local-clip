@@ -1,0 +1,13 @@
+# Games that automatically start OBS replay buffer while open.
+# One process name per line (case-insensitive, .exe optional).
+# Lines starting with # or ; are ignored. Changes reload automatically.
+
+cs2
+RocketLeague
+PathOfExile_x64Steam
+PathOfExileSteam
+VALORANT-Win64-Shipping
+RobloxPlayerBeta
+javaw
+FallGuys_client_game
+aces

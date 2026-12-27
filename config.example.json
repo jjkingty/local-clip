@@ -1,0 +1,24 @@
+{
+  "hotkey": {
+    "modifiers": ["Ctrl", "Alt"],
+    "key": "F10",
+    "rolloverMs": 400,
+    "cooldownMs": 3000
+  },
+  "deviceFilter": [],
+  "obs": {
+    "exePath": "C:\\Program Files\\obs-studio\\bin\\64bit\\obs64.exe",
+    "profile": "Replay",
+    "collection": "Replay",
+    "clipsDir": "",
+    "wsHost": "127.0.0.1",
+    "wsPort": 0,
+    "autoStartForGames": true,
+    "watcherIntervalSeconds": 10,
+    "exitGraceSeconds": 30
+  },
+  "notifications": {
+    "sound": true,
+    "balloon": true
+  }
+}
