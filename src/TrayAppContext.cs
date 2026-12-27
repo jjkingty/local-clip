@@ -256,6 +256,7 @@ namespace LocalClip
         private void StopObsGracefully()
         {
             try { ObsWsClient.StopReplayBuffer(_config.obs, 3000); } catch { }
+            Thread.Sleep(400);
 
             Process[] obsProcs = Process.GetProcessesByName("obs64");
             foreach (Process proc in obsProcs)
@@ -282,7 +283,6 @@ namespace LocalClip
             {
                 if (!IsObsRunning()) return;
                 _gameWatcher.NotifyManualObsStop();
-                ObsWsClient.StopReplayBuffer(_config.obs, 3000);
                 StopObsGracefully();
             });
         }
